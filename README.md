@@ -66,6 +66,10 @@ Discussion is important, but clarity comes from doing. When a problem is ambiguo
 
 I believe in fixing small problems before they become big ones. Quality is part of how we build, not something we tack on afterwards. Steady improvements to tooling, code, process, and product compound over time into better velocity and more reliable systems. This includes non-functional quality such as clear documentation, thoughtful abstractions, tests that give us confidence, strong performance characteristics, great usability, basic accessibility, and secure foundations.
 
+**Gain a shared understanding of quality**
+
+Quality does not mean the same thing in every organization or team. What level of quality we aim for depends on factors such as company stage, team composition, risk tolerance, and engineering culture. Misaligned expectations about quality often lead to friction, rework, and frustration. Because of that, it is important to me that we explicitly build a shared understanding of what "good" means for us in a given context.
+
 ## **What You Can Expect From Me**
 
 **Calm, predictable leadership**
